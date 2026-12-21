@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Débora Melamed — Digital Technology Portfolio</title>
+  <meta name="description" content="Selected projects in software engineering, artificial intelligence, data science and interaction design by Débora Melamed, a Digital Technology student at Universidad Torcuato Di Tella.">
+  <meta name="theme-color" content="#fcfcfd">
+  <link rel="canonical" href="https://dmelamed1.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%233045ef%22%2F%3E%3Cg%20color%3D%22white%22%20transform%3D%22translate(4%2018)%20scale(.9)%22%3E%3Cpath%20d%3D%22M22%202v26m0-10a9%209%200%201%201-18%200%209%209%200%201%201%2018%200zm8-8v18m0-11a7%207%200%200%201%2014%200v11m0-11a7%207%200%200%201%2014%200v11%22%20stroke%3D%22currentColor%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./art.js"></script>
+  <script defer src="./portfolio.js"></script>
+  <noscript><style>.art,.filters,.plus,.cover{display:none}.hero{display:block}.project button{cursor:default}</style></noscript>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to selected work</a>
+  <header class="wrap">
+    <a class="brand" href="#top" aria-label="Débora Melamed, home"><svg viewBox="0 -1 62 33" aria-hidden="true"><path d="M22 2v26m0-10a9 9 0 1 1-18 0 9 9 0 1 1 18 0zm8-8v18m0-11a7 7 0 0 1 14 0v11m0-11a7 7 0 0 1 14 0v11" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/></svg></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a class="github" href="https://github.com/dmelamed1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.16c-3.25.7-3.93-1.38-3.93-1.38-.53-1.36-1.3-1.72-1.3-1.72-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.2 1.8 1.2 1.04 1.8 2.74 1.28 3.41.98.1-.76.4-1.28.74-1.57-2.6-.3-5.33-1.3-5.33-5.79 0-1.28.46-2.33 1.2-3.15-.11-.3-.52-1.49.12-3.1 0 0 .98-.32 3.22 1.2a11.2 11.2 0 0 1 5.86 0c2.23-1.52 3.22-1.2 3.22-1.2.64 1.61.24 2.8.12 3.1a4.55 4.55 0 0 1 1.2 3.15c0 4.5-2.75 5.49-5.36 5.78.42.36.79 1.07.79 2.16v3.21c0 .31.21.67.81.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+        GitHub
+      </a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name">Débora<br>Melamed<span>.</span></h1>
+        <p>I’m a third-year Digital Technology student at <strong>Universidad Torcuato Di Tella</strong> interested in software engineering, artificial intelligence, and data science.</p>
+      </div>
+      <div class="art" aria-hidden="true"><canvas title="Drag to rotate"></canvas></div>
+    </section>
+    <section id="work" aria-labelledby="work-title">
+      <div class="heading">
+        <h2 id="work-title">Selected work</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button data-category="all" aria-pressed="true">All</button>
+          <button data-category="software" aria-pressed="false">Software</button>
+          <button data-category="data" aria-pressed="false">AI &amp; Data</button>
+          <button data-category="design" aria-pressed="false">Design</button>
+        </div>
+      </div>
+      <div class="sr-only" id="count" role="status"></div>
+      <div class="grid">
+        <article class="project" data-key="wedding">
+          <button aria-haspopup="dialog" aria-label="Read about Wedding Planner" disabled>
+            <span class="cover"></span>
+            <span class="type">Full-stack development</span>
+            <span class="title">Wedding Planner<span class="plus" aria-hidden="true"></span></span>
+            <span class="summary">A shared workspace for guest lists, seating plans, budgets, and vendors.</span>
+          </button>
+          <noscript><a href="https://github.com/dmelamed1/wedding-planner">View source on GitHub</a></noscript>
+        </article>
+        <article class="project" data-key="boarding">
+          <button aria-haspopup="dialog" aria-label="Read about Aircraft Boarding Simulator" disabled>
+            <span class="cover"></span>
+            <span class="type">Simulation &amp; analytics</span>
+            <span class="title">Aircraft Boarding Simulator<span class="plus" aria-hidden="true"></span></span>
+            <span class="summary">A simulation of how 100 passengers board a plane, one second at a time.</span>
+          </button>
+        </article>
+        <article class="project" data-key="checkout">
+          <button aria-haspopup="dialog" aria-label="Read about Smart Checkout Vision" disabled>
+            <span class="cover"></span>
+            <span class="type">Computer vision</span>
+            <span class="title">Smart Checkout Vision<span class="plus" aria-hidden="true"></span></span>
+            <span class="summary">A checkout prototype that follows grocery items from video to receipt.</span>
+          </button>
+        </article>
+        <article class="project" data-key="land">
+          <button aria-haspopup="dialog" aria-label="Read about EuroSAT Land Cover" disabled>
+            <span class="cover"></span>
+            <span class="type">Deep learning</span>
+            <span class="title">EuroSAT Land Cover<span class="plus" aria-hidden="true"></span></span>
+            <span class="summary">A comparison of two ways to classify land cover in satellite imagery.</span>
+          </button>
+        </article>
+        <article class="project" data-key="music">
+          <button aria-haspopup="dialog" aria-label="Read about Music Genre Classification" disabled>
+            <span class="cover"></span>
+            <span class="type">Machine learning</span>
+            <span class="title">Music Genre Classification<span class="plus" aria-hidden="true"></span></span>
+            <span class="summary">Predicting six music genres from the acoustic features of a song.</span>
+          </button>
+        </article>
+        <article class="project" data-key="logi">
+          <button aria-haspopup="dialog" aria-label="Read about LOGI 2040" disabled>
+            <span class="cover"></span>
+            <span class="type">Interaction design</span>
+            <span class="title">LOGI 2040<span class="plus" aria-hidden="true"></span></span>
+            <span class="summary">An interactive story about borrowing everyday objects in a future city.</span>
+          </button>
+        </article>
+      </div>
+    </section>
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="bio">
+        <p>I like tracing a technical decision back to the person it affects. In our checkout project, that meant following a grocery item across video frames to see whether a shopper would pay for it twice.</p>
+        <dl>
+          <div><dt>Education</dt><dd>Digital Technology, Universidad Torcuato Di Tella<br>Third year</dd></div>
+          <div><dt>Development</dt><dd>Python, JavaScript, HTML, CSS, FastAPI, SQLite</dd></div>
+          <div><dt>AI &amp; data</dt><dd>PyTorch, scikit-learn, OpenCV, NumPy, pandas</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Débora Melamed</span>
+    <div class="footlinks">
+      <a href="https://github.com/dmelamed1">GitHub ↗</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="case-title">
+    <div class="topline">
+      <span class="type"></span>
+      <button class="close" aria-label="Close project" autofocus>×</button>
+    </div>
+    <div class="detail"></div>
+  </dialog>
+</body>
+</html>

@@ -28,7 +28,7 @@ nav a:hover,footer a:hover,.text-link:hover {color:var(--blue)}
 .github svg {width:19px;height:19px;fill:currentColor}
 .hero {display:grid;grid-template-columns:1fr 1.05fr;align-items:center;position:relative;padding:clamp(50px,5.75vw,90px) 0 clamp(56px,6vw,90px);isolation:isolate}
 .intro {z-index:1}
-h1 {font-size:clamp(76px,8.3vw,118px);line-height:.92;font-weight:600;letter-spacing:-.084em;margin-left:-.057em}
+h1 {font-size:clamp(76px,8.3vw,118px);line-height:.92;font-weight:600;letter-spacing:-.062em;margin-left:-.057em}
 h1 span {color:var(--blue)}
 .intro p {margin-top:30px;max-width:450px;font-size:clamp(18px,1.5vw,21px);line-height:1.5;letter-spacing:-.028em;color:var(--muted);text-wrap:pretty}
 .intro strong {font-weight:500;color:var(--ink)}
