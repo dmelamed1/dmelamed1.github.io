@@ -134,5 +134,36 @@ const logiArt = () => frame('#c6eee9', `
  <circle cx="-269" cy="-111" r="12" fill="#fe6d31"/><circle cx="280" cy="93" r="12" fill="#fe6d31"/>
 </g>`);
 
-const covers = {wedding:weddingArt, boarding:boardingArt, checkout:checkoutArt,
+// Schematic clusters only. Coordinates are deliberately fictional.
+function logisticsArt() {
+  const depots = [
+    [173,172,"#314aec",[[78,76],[123,97],[236,62],[300,122],[67,219],[223,274],[112,292]]],
+    [405,324,"#007765",[[253,386],[289,300],[348,208],[430,200],[517,275],[504,390],[388,439]]],
+    [625,145,"#dc512c",[[453,78],[560,91],[659,54],[734,124],[696,231],[600,271]]]
+  ];
+  const network = depots.map(([x,y,color,points]) => `
+    <g stroke="${color}" fill="${color}">
+      ${points.map(([a,b]) => `<path d="M${x} ${y} L${a} ${b}" stroke-width="3" fill="none"/>
+        <circle cx="${a}" cy="${b}" r="9" stroke="white" stroke-width="3"/>`).join("")}
+      <circle cx="${x}" cy="${y}" r="34" stroke="white" stroke-width="5"/>
+      <path transform="translate(${x} ${y})" d="M-16 13V-6L0-16 16-6V13H9V0H-9V13Z M-5 6H5M-5 12H5"
+        fill="white" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>`).join("");
+  return frame("#f4f1e9", `
+    <defs>
+      <pattern id="blocks" width="93" height="54" patternUnits="userSpaceOnUse" patternTransform="rotate(-17)">
+        <rect x="3" y="3" width="86" height="47" rx="5" fill="#e4e2d9"/>
+        <path d="M46 3v47" stroke="#f1efe7" stroke-width="3"/>
+      </pattern>
+    </defs>
+    <rect width="800" height="485" fill="url(#blocks)"/>
+    <path d="M-40 427Q140 405 257 241T480 -40M-20 22L832 430" stroke="#fffdf7" stroke-width="14" fill="none"/>
+    <path d="M512 510Q558 347 683 336T830 242V510Z" fill="#a6dbe7" stroke="#fffdf7" stroke-width="9"/>
+    ${network}
+    <g transform="translate(32 410)"><rect width="266" height="46" rx="23" fill="#162642"/>
+      <text x="133" y="30" text-anchor="middle" font-size="18" letter-spacing="1" fill="white">1,100 sellers · 310 depots</text>
+    </g>`);
+}
+
+const covers = {wedding:weddingArt, logistics:logisticsArt, boarding:boardingArt, checkout:checkoutArt,
   land:landArt, music:musicArt, logi:logiArt};

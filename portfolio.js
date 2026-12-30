@@ -18,6 +18,18 @@ const projects = [
     "url": "https://github.com/dmelamed1/wedding-planner"
   },
   {
+    "key": "logistics",
+    "name": "First-Mile Logistics",
+    "field": "Algorithms & optimization",
+    "cat": "software",
+    "tags": ["Python", "Generalized assignment", "Greedy heuristics", "Iterated local search"],
+    "brief": "Finding a drop-off point for each of 1,100 sellers across 310 depots.",
+    "story": "What happens when several sellers want to drop off parcels at the same depot and it fills up? Sending one seller a little farther might save another a much longer trip.",
+    "method": "My teammates and I compared two strategies in Python. The first assigned each seller to the nearest available depot in turn. The second prioritized sellers who faced the longest detour if their first choice filled up. We then used iterated local search to test swaps and reassignments.",
+    "outcome": "Starting from the second strategy, local search reduced the total assignment cost by 1.7%, from 718 to 705.7. All 1,100 sellers received a drop-off point, and none of the 310 depots exceeded capacity.",
+    "credit": "Team of three · Algorithm Design · Universidad Torcuato Di Tella"
+  },
+  {
     "key": "boarding",
     "name": "Aircraft Boarding Simulator",
     "field": "Simulation & analytics",
